@@ -1,9 +1,9 @@
 # DT-Assisted Beam Prediction Under Missing Sensor Observations
 
-Code for the ICASSP 2027 paper
+Code for the paper
 
 > M. Ma, N. T. Nguyen, A. Alkhateeb, A. L. Swindlehurst, and M. Juntti,
-> "Digital Twin-Assisted Beam Prediction Under Missing Sensor Observations," in Proc. IEEE ICASSP, 2027.
+> "Digital Twin-Assisted Beam Prediction Under Missing Sensor Observations," submitted to IEEE ICASSP 2027.
 
 A transformer-based model predicts the optimal beams for the current slot and
 J = 3 future slots from a sequence of 8 camera images. Real images can go missing
@@ -95,11 +95,4 @@ distance-based accuracy (DBA) per slot (t, ..., t+3) and their averages
 
 ## Citation
 
-```
-@inproceedings{Ma2027DTBeam,
-  author    = {Mengyuan Ma and Nhan Thanh Nguyen and Ahmed Alkhateeb and A. Lee Swindlehurst and Markku Juntti},
-  title     = {Digital Twin-Assisted Beam Prediction Under Missing Sensor Observations},
-  booktitle = {Proc. IEEE Int. Conf. Acoust., Speech, Signal Process. (ICASSP)},
-  year      = {2027}
-}
-```
+The paper is under review. Citation details will be added after the decision.
